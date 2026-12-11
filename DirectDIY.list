@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,owmlab.net
 DOMAIN-SUFFIX,oraclecloud.com
 DOMAIN-SUFFIX,oracleinfinity.io
 DOMAIN-SUFFIX,oracle.com
+DOMAIN-SUFFIX,cloudflarestorage.com
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
